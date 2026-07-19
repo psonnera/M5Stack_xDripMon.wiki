@@ -4,7 +4,7 @@ A **Bluetooth-only** glucose monitor for the M5Stack. Your phone connects
 directly to the device over BLE and pushes each reading — there is **no Wi-Fi,
 no web server and no cloud** involved.
 
-![Main page](images/device-04-main.png)
+![Main page](images/device-04-main.jpg)
 
 > **Based on [M5_NightscoutMon](https://github.com/mlukasek/M5_NightscoutMon)
 > by Martin Lukasek.** The on-screen interface (main page, big-glucose page,
