@@ -22,7 +22,7 @@ generates one.
 If **Mac address** already holds an address from a previous band or a previous
 pairing, xDrip will keep chasing that old device and never find the M5Stack.
 
-![Existing Mac address](images/xdrip-03-macaddress-existing.jpg)
+![Send Readings ON](images/xdrip-04-sendreadings.jpg)
 
 Tap **Mac address**, clear the field completely, and tap **OK** — *leave it
 empty for auto search*.
@@ -39,26 +39,22 @@ address in automatically:
 On the device, the Bluetooth icon goes **steady blue** and the log shows
 `auth OK` once authentication succeeds.
 
-## 4. Turn on Send Readings
-
-Enable **Send Readings** so xDrip pushes the glucose value to the band. (Leave
-**Vibrate on readings** off unless you want it.)
-
-![Send Readings ON](images/xdrip-04-sendreadings.jpg)
-
-## 5. Confirm it works — send a reading manually
+## 4. Confirm it works — send a reading manually
 
 Rather than wait for the next 5-minute cycle, push the current value now. Scroll
-down and tap **Update BG manually**; when asked **"Update BG data now?"**, tap
+down and tap **Update BG manually**;
+
+![Existing Mac address](images/xdrip-03-macaddress-existing.jpg)
+
+when asked **"Update BG data now?"**, tap
 **Yes**.
 
 ![Update BG data now](images/xdrip-06-updatebg.jpg)
 
-Within a moment the device should show the value and trend arrow on the main
+Within a moment the device should show the value on the main
 page. From then on each new reading arrives automatically (≤ 5 min).
 
-A short press of **B** on the device snoozes the alarm — in Android mode this
-also snoozes the xDrip alert.
+You will need to wait more measurement to see the trend arrow and delta.
 
 ## Notes
 
