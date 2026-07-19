@@ -1,21 +1,18 @@
 # Install with an Android phone
 
-The **M5Stack Loader** app flashes xDripMon straight from an Android phone — no
-computer, no Arduino, no Wi-Fi. This is the easiest way to install the firmware.
+The **M5Stack Loader** app flashes xDripMon straight from an Android phone — no computer, no Arduino.
+
+This is the easiest way to install the firmware.
 
 ## You need
 
 - An Android phone (Android 10 or later).
 - A **USB-C data cable** (a charge-only cable will not work).
-- The **M5Stack Loader** app installed on the phone — download the APK from its
-  [Releases page](https://github.com/psonnera/M5StackLoader/releases) while it
-  awaits the Play Store.
+- The **M5Stack Loader** app installed on the phone — download the APK from its [Releases page](https://github.com/psonnera/M5StackLoader/releases) while it awaits the Play Store.
 
 ## 1. Choose the firmware
 
-Open **M5Stack Loader** and, at *"What would you like to flash?"*, tap the
-**Bluetooth** tile — that is the **M5Stack_xDripMon** firmware. (The owl tile is
-the original Wi-Fi NightscoutMon; the box tile flashes a custom GitHub repo.)
+Open **M5Stack Loader** and, at *"What would you like to flash?"*, tap the **Bluetooth** tile — that is the **M5Stack_xDripMon** firmware. (The owl tile is the original Wi-Fi NightscoutMon; the box tile flashes a custom GitHub repo.)
 
 ![Choose xDripMon](images/install-01-chooser.png)
 

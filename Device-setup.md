@@ -13,15 +13,16 @@ readings will come from, **before** it starts Bluetooth:
 - Press **A** (left button) for **xDrip (Android)**.
 - Press **C** (right button) for **xDrip4iOS (iOS)**.
 
+Now set up your phone: **[xDrip (Android)](xDrip-Android)** or **[xDrip4iOS (iOS)](xDrip4iOS)**. 
+
 The choice is stored and is not asked again until the next factory reset. You
-can still change it later from the menu (**Data source**). After that the splash
-screen shows the version and the selected source:
+can still change it later from the menu (**Data source**).
+
+After that the splash screen shows the version and the selected source at each restart:
 
 ![Splash screen](images/device-01-splash.jpg)
 
-Now set up your phone: **[xDrip (Android)](xDrip-Android)** or
-**[xDrip4iOS (iOS)](xDrip4iOS)**. Until the phone connects, the main page shows
-`---` instead of a value.
+Until the phone connects, the main page shows `---` instead of a value.
 
 ![Waiting for a reading](images/device-03-main-nodata.jpg)
 
