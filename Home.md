@@ -35,7 +35,7 @@ Chosen on first boot and changeable any time from the menu:
 - To flash it, either:
   - an **Android phone** with the
     [M5Stack Loader](https://github.com/psonnera/M5StackLoader) app — the easiest route, no computer needed — see **[Install with an Android phone](Install-Android)**, or
-  - a **computer** with esptool — see **[Flashing from a computer](Flashing-from-a-computer)**.
+  - a **computer** with the M5Burner utility — see **[Flashing from a computer](Flashing-from-a-computer)**.
 - A phone running **xDrip (Android)** or **xDrip4iOS (iOS)**.
 
 ## Hardware notes

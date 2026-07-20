@@ -1,47 +1,119 @@
 # Flashing from a computer
 
-If you would rather not use the [Android app](Install-Android), you can flash
-the pre-built firmware from a computer. On **Windows** the release ships with the
-**M5Burner** app embedded, so there is nothing else to install but the USB
-driver. **macOS** is the most involved option and is linked at the bottom.
+If you would rather not use the [Android app](Install-Android), you can flash the
+firmware from a computer. On **Windows** this is done with the official
+**M5Burner** utility, which downloads the xDripMon firmware for you — Arduino is
+not required. **macOS** is the most involved option and is linked at the bottom.
 
 > This project ships a single build for the **16 MB M5Stack cores** —
-> **Basic 16 MB / v2.7, Fire, and Core2**. One binary covers all three.
+> **Basic 2.6 / 2.7, Fire, and Core2**. One binary covers all three.
 
 ## Windows
 
-### 1. Install the USB driver
+### 1. Install the M5Stack USB driver
 
-The M5Stack uses a **CP210x (Silicon Labs)** USB-to-UART bridge.
+Connect your M5Stack to your computer with the USB cable, open the device manager
+(right click on the Start button > Device Manager) and check under **Ports (COM &
+LPT)** if a new COM port appeared.
 
-- Windows 10/11: install the driver linked from the
-  [M5Stack docs](https://docs.m5stack.com/en/arduino/arduino_ide).
-- Older Windows: get the **CP210x VCP** driver from
-  [Silicon Labs](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers),
-  extract the zip, run the installer and finish the wizard.
+![Device manager showing the M5Stack COM port](images/pc-01-devicemanager.png)
 
-> If an older SiLabs driver is already installed you may need to remove it before
-> Windows shows the M5Stack serial port.
+**If a new COM port appears, no driver is needed: skip to
+[Download and install M5Burner](#2-download-and-install-m5burner).**
 
-### 2. Download the release
+If no port appeared, go to the
+[M5Stack download page](https://docs.m5stack.com/en/download?id=usb%20driver),
+section **USB Driver**, and download the driver matching your device:
 
-Download the latest zip from the
-[Releases page](https://github.com/psonnera/M5Stack_xDripMon/releases). It
-already contains the **M5Burner** app and the xDripMon firmware — no separate
-download needed. Extract it to `C:\` or another location **whose path has no
-spaces**.
+- **CH9102 chip** (most recent Basic and Core2 units): `CH9102_VCP_SER_Windows`
+- **CP2104 chip** (older Basic and Core units): `CP210x_VCP_Windows`. Also
+  available from SiLabs:
+  https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers
 
-### 3. Flash with M5Burner
+![M5Stack USB Driver download page](images/pc-02-driver-download.png)
 
-1. Plug the M5Stack in and confirm it appears in **Device Manager** under **Ports
-   (COM & LPT)** — note its **COM** number.
-2. Run the **M5Burner** executable from the extracted folder. Allow it through
-   Windows Defender / SmartScreen if prompted.
-3. Select the correct **COM port** and set the **baudrate to 921600**.
-4. Choose the **M5Stack_xDripMon** firmware (the 16 MB build for Basic 2.7 /
-   Fire / Core2).
-5. Click **Erase** (skip if nothing happens), then click **Burn**.
-6. When it finishes, the device reboots into xDripMon.
+In the Downloads folder, extract the .zip file, open the extracted folder and run
+the installer for the correct platform type of the driver (x64 for most
+computers).
+
+![Extracting the USB driver .zip file](images/pc-03-driver-extract.png)
+
+Next, Accept, Next, Finish.
+
+Reconnect your M5Stack and check the COM port appears in the device manager.
+
+> If you have previous versions of SiLabs drivers you might need to remove them
+> in order to see the M5Stack serial port.
+
+### 2. Download and install M5Burner
+
+Go to the official M5Burner page
+https://docs.m5stack.com/en/uiflow/m5burner and download the **Win x64** version.
+
+![M5Burner download page](images/pc-04-m5burner-download.png)
+
+From the Downloads folder, extract the .zip file, for example to `C:\`
+
+**You can extract it wherever you want, but avoid a path name with spaces
+inside.**
+
+From the extracted folder, run `M5Burner.exe`
+
+If Windows Defender SmartScreen shows a warning, click **More info** then **Run
+anyway**. M5Burner is the official flashing tool from M5Stack, it is safe to run.
+
+![Windows Defender SmartScreen](images/pc-05-smartscreen.png)
+
+### 3. Get the xDripMon firmware
+
+The firmware is published on M5Burner by the developer and is found with the
+search bar.
+
+1. In the **Device Type** list on the left, select **CORE** — the xDripMon build
+   is published there for all supported cores (Basic 2.6 / 2.7, Fire and Core2).
+
+2. Type **xDrip** in the search bar at the top and press Enter.
+
+3. On the **xDripMon** result, click **Download**.
+
+![Select CORE, search xDrip and click Download](images/pc-06-search-xdrip.png)
+
+### 4. Flash the firmware
+
+Once downloaded, the firmware entry shows **Remove** and **Burn** buttons. Click
+**Burn**.
+
+![The Burn button on the downloaded firmware](images/pc-07-burn-button.png)
+
+A **Notice** warns that this is unofficial firmware. This is expected: xDripMon
+is a community firmware, not published by M5Stack. Click **Continue**.
+
+![Unofficial firmware notice](images/pc-08-notice.png)
+
+The burn window opens:
+
+1. Check your M5Stack is connected.
+2. Select the **COM** port of your device (the one you saw in the device
+   manager).
+3. Select baudrate **921600**.
+4. Click **Start**.
+
+![Burn window with COM port and baudrate](images/pc-09-burn-window.png)
+
+The firmware is written to your device, showing the progress:
+
+![Burning in progress](images/pc-10-burning.png)
+
+When it finishes, **Burn successfully, click here to return** appears. Click it
+to return to M5Burner.
+
+![Burn completed successfully](images/pc-11-done.png)
+
+> **Troubleshooting:** if the burn fails or stops, try again with a lower
+> baudrate (115200), use a different USB cable or USB port, and make sure no
+> other program (Arduino IDE, serial monitor) is using the COM port.
+
+Congratulations, you programmed your M5Stack.
 
 Continue with **[Device setup](Device-setup)**.
 
