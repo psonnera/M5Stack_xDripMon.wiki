@@ -61,8 +61,8 @@ Copyright © 2023-2026 Patrick Sonnerat, released under the **GNU GPL v3**
 xDripMon builds on other free software:
 
 - **[M5_NightscoutMon](https://github.com/mlukasek/M5_NightscoutMon)** by
-  Martin Lukasek (GPL v3) — the on-screen interface and the LED strip
-  handling are ported from it, and its
+  Martin Lukasek (GPL v3) — the on-screen interface, the LED strip
+  handling and the alarm tone patterns are ported from it, and its
   [xDrip4iOS fork](https://github.com/JohanDegraeve/M5_NightscoutMon) by
   Johan Degraeve provided the "M5Stack" Bluetooth protocol. The analog clock
   face originates from Bodmer's TFT_eSPI *TFT_Clock* example.
