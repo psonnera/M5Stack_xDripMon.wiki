@@ -54,6 +54,34 @@ Chosen on first boot and changeable any time from the menu:
 
 ## License & credits
 
-GPL v3. UI ported from **M5_NightscoutMon** (Martin Lukasek, GPL v3);
+Copyright © 2023-2026 Patrick Sonnerat, released under the **GNU GPL v3**
+([full text](https://github.com/psonnera/M5Stack_xDripMon/blob/main/LICENSE)).
+**Not a medical device** — never rely on it for treatment decisions.
 
-Bluetooth protocol reference from **xDrip** and **xdripswift**.
+xDripMon builds on other free software:
+
+- **[M5_NightscoutMon](https://github.com/mlukasek/M5_NightscoutMon)** by
+  Martin Lukasek (GPL v3) — the on-screen interface and the LED strip
+  handling are ported from it, and its
+  [xDrip4iOS fork](https://github.com/JohanDegraeve/M5_NightscoutMon) by
+  Johan Degraeve provided the "M5Stack" Bluetooth protocol. The analog clock
+  face originates from Bodmer's TFT_eSPI *TFT_Clock* example.
+- **[xDrip+](https://github.com/NightscoutFoundation/xDrip)** (Nightscout
+  Foundation, GPL v3) — the Mi Band 2 emulation is derived from its Mi Band
+  support (itself based on
+  [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge)), as are
+  the trend-arrow characters and the settings-QR format.
+- **[xdripswift / xDrip4iOS](https://github.com/JohanDegraeve/xdripswift)**
+  by Johan Degraeve (GPL v3) — reference for the M5Stack protocol opcodes.
+- **IoT Icon Set 16x16** by Artur Funk (GPL v3) — status-bar icons.
+- **Free_Fonts.h** from Bodmer's
+  [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) examples; the GFX FreeFonts
+  derive from the GNU FreeFont project.
+
+Libraries: [M5Unified / M5GFX](https://github.com/m5stack/M5Unified) (MIT),
+[NimBLE-Arduino](https://github.com/h2zero/NimBLE-Arduino) (Apache-2.0),
+[Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel)
+(LGPL-3.0), mbedTLS via ESP-IDF (Apache-2.0).
+
+The full source code is available at
+[github.com/psonnera/M5Stack_xDripMon](https://github.com/psonnera/M5Stack_xDripMon).
