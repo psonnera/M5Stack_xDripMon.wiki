@@ -132,7 +132,6 @@ In short: install the CP210x driver, `brew install esptool`, then
 
 ## Build from source
 
-To compile it yourself instead, use the Arduino IDE or arduino-cli with:
-
-- board package **M5Stack 2.1.1** (targets M5Core / M5Fire / M5Core2)
-- libraries **M5Unified** (with M5GFX) and **NimBLE-Arduino 2.x**
+To compile it yourself instead of flashing the released binaries, see
+**[Building from source](Building-from-source)** — required board package,
+libraries and step-by-step Arduino IDE instructions.

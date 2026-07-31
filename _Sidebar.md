@@ -11,6 +11,9 @@
 - [xDrip (Android)](xDrip-Android)
 - [xDrip4iOS (iOS)](xDrip4iOS)
 
+**Develop**
+- [Building from source](Building-from-source)
+
 ---
 Based on [M5_NightscoutMon](https://github.com/mlukasek/M5_NightscoutMon)
 by Martin Lukasek.
