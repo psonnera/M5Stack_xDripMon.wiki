@@ -83,7 +83,7 @@ Whether the clock survives a reset depends on the core and the data source:
 
 - **Core2** — has a battery-backed RTC, so the clock is kept across resets in
   either mode.
-- **Basic / Fire** — no RTC, so the clock is lost on every power-off:
+- **Basic / Fire** and the **1.54" boards** — no RTC, so the clock is lost on every power-off:
   - **xDrip4iOS** re-syncs the time automatically when the phone reconnects.
   - **xDrip (Android)** has **no time sync** — re-enter it here after each reset.
     (The "minutes ago" counter still works from the internal timer.)

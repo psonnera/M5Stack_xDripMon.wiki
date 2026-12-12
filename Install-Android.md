@@ -33,6 +33,12 @@ time.)
 The app detects the board and shows the firmware it will write. Check the model
 and version look right, then tap **Flash firmware**.
 
+If a **Board** drop-down is shown, several supported boards share this chip: the
+M5Stack is preselected, so change it only if you plugged in a **Waveshare
+ESP32-S3-LCD-1.54** or a **Spotpear ESP32-S3-LCD-1.54** (hold their **BOOT**
+button while plugging them in so the phone sees them; the Waveshare must be
+switched on first with its PWR button).
+
 ![Ready to flash](images/install-04-ready.jpg)
 
 It writes the bootloader, partition table and application. The first blocks load
@@ -52,7 +58,7 @@ Continue with **[Device setup](Device-setup)**.
 
 The box tile (*Custom firmware from GitHub*) can flash straight from a
 repository that contains a `Binaries` folder with a `firmware.json` and an
-`ESP32_16MB` build. Enter `psonnera/M5Stack_xDripMon` (or the full
+`ESP32_16MB` (or `WS_LCD154` / `SP_LCD154`) build. Enter `psonnera/M5Stack_xDripMon` (or the full
 `https://github.com/psonnera/M5Stack_xDripMon`) to pull the latest build.
 
 ![Custom repo](images/install-07-custom-repo.png)

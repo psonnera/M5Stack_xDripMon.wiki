@@ -10,6 +10,13 @@ One build covers the whole 16 MB lineup — **Basic 2.6/2.7, Fire and Core2**.
 The board model (PMU, IMU, touch…) is auto-detected at runtime by M5Unified,
 so there is a single binary and a single board selection.
 
+> The two **1.54" ESP32-S3 boards** (Waveshare `WS_LCD154`, Spotpear `SP_LCD154`)
+> **cannot be built from the IDE menus**: they need a global compiler define
+> (`DEVICE_WS_LCD_154` / `DEVICE_SP_LCD_154`, which swaps M5Unified for the
+> `hal_lcd154` shim) and the plain **esp32:esp32 2.0.16** board package instead of
+> the M5Stack one. Use the command-line script at the bottom of this page with
+> `-Target WS_LCD154` or `-Target SP_LCD154`.
+
 ## 1. Install the Arduino IDE
 
 Download **Arduino IDE 2.x** from [arduino.cc/en/software](https://www.arduino.cc/en/software)
@@ -93,7 +100,8 @@ arduino-cli (including the one bundled inside Arduino IDE 2.x) and drops the
 three flashable binaries in `Binaries/ESP32_16MB/`:
 
 ```
-Scripts\build.bat
+Scripts\build.bat                      (M5Stack build)
+Scripts\build.bat -Target WS_LCD154    (or SP_LCD154, or All)
 ```
 
 See [`Scripts/README.md`](https://github.com/psonnera/M5Stack_xDripMon/blob/main/Scripts/README.md)

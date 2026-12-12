@@ -6,7 +6,9 @@ firmware from a computer. On **Windows** this is done with the official
 not required. **macOS** is the most involved option and is linked at the bottom.
 
 > This project ships a single build for the **16 MB M5Stack cores** —
-> **Basic 2.6 / 2.7, Fire, and Core2**. One binary covers all three.
+> **Basic 2.6 / 2.7, Fire, and Core2**. One binary covers all three. The two
+> **1.54" ESP32-S3 boards** have their own builds, which M5Burner does not carry:
+> flash them with esptool as described [at the bottom](#the-154-esp32-s3-boards).
 
 ## Windows
 
@@ -129,6 +131,25 @@ the release zip (the `ESP32_16MB` folder):
 In short: install the CP210x driver, `brew install esptool`, then
 `write_flash` the `bootloader`, `partitions` and `.ino` binaries from the
 `ESP32_16MB` folder at offsets `0x1000`, `0x8000` and `0x10000`.
+
+## The 1.54" ESP32-S3 boards
+
+The **Waveshare ESP32-S3-LCD-1.54** (build `WS_LCD154`) and the **Spotpear
+ESP32-S3-LCD-1.54** (build `SP_LCD154`) are not in M5Burner. Download the three
+binaries of the matching `Binaries/<build>/` folder from the
+[repository](https://github.com/psonnera/M5Stack_xDripMon/tree/main/Binaries) (or
+the release zip), install [esptool](https://docs.espressif.com/projects/esptool/)
+(`pip install esptool`), hold the board's **BOOT** button while plugging it in
+(the Waveshare must be switched on first with its PWR button — no driver is
+needed, the chip has native USB), then:
+
+```
+esptool --chip esp32s3 -p COMx write_flash 0x0 M5Stack_xDripMon.ino.bootloader.bin 0x8000 M5Stack_xDripMon.ino.partitions.bin 0x10000 M5Stack_xDripMon.ino.bin
+```
+
+Note the bootloader offset **0x0** (the M5Stack cores use 0x1000). Unplug and
+replug (or press RESET) to leave download mode. The
+[Android app](Install-Android) is the simpler route for these boards.
 
 ## Build from source
 

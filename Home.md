@@ -32,10 +32,13 @@ Chosen on first boot and changeable any time from the menu:
 
 - An **M5Stack Core** with 16 MB flash — **Basic 2.6 / 2.7, Fire, or Core2**.
   One firmware binary covers all three.
+  **Or** one of the pocket-size **1.54" ESP32-S3 boards** (separate binaries, see
+  [Hardware notes](#hardware-notes)): the **Waveshare ESP32-S3-LCD-1.54** / *Touch-LCD-1.54*
+  or the **Spotpear ESP32-S3-LCD-1.54 "MUMA"**.
 - To flash it, either:
   - an **Android phone** with the
     [M5Stack Loader](https://github.com/psonnera/M5StackLoader) app — the easiest route, no computer needed — see **[Install with an Android phone](Install-Android)**, or
-  - a **computer** with the M5Burner utility — see **[Flashing from a computer](Flashing-from-a-computer)**.
+  - a **computer** with the M5Burner utility (M5Stack) or esptool (1.54" boards) — see **[Flashing from a computer](Flashing-from-a-computer)**.
 - A phone running **xDrip (Android)** or **xDrip4iOS (iOS)**.
 
 ## Hardware notes
@@ -43,6 +46,17 @@ Chosen on first boot and changeable any time from the menu:
 - Any of the supported cores costs under $100. The M5Stack **Basic** is the cheapest.
 - The included USB cable is short; a longer **data** cable is handy for programming and for use as a bedside monitor.
 - **Core2** keeps the clock across resets (battery-backed RTC); **Basic / Fire** do not — see [Device setup → Time & clock](Device-setup#time--clock).
+- **1.54" boards (December 2026)** — the Waveshare ESP32-S3-LCD-1.54 (about US$20) and the
+  Spotpear ESP32-S3-LCD-1.54 "MUMA" (AliExpress, about 15€ - US$17, often sold as a *"xiaozhi AI"
+  N16R8* kit) have a 240×240 square screen, a speaker, a battery connector with charger and a
+  couple of physical buttons. The 320×240 interface is scaled down onto the square screen, and
+  the three M5Stack buttons become the bottom thirds of the touch screen (the physical keys work
+  too). No RTC (clock behaves like the Basic / Fire), no LED strip. **Compiled but not yet
+  validated on real hardware** — feedback from owners is very welcome.
+- **Not supported:** the cheap 1.54" **"Smart Weather Clock" cubes** sold on Walmart, Amazon and
+  AliExpress (TAPDRA / Seort "Mini Clock" and similar): they contain an **ESP8266**, which has
+  no Bluetooth at all. For those, the open-source
+  [GlucoCube](https://github.com/vortecguy/glucocube) project is a Wi-Fi / Nightscout alternative.
 
 ## Pages
 
